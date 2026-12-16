@@ -10,25 +10,17 @@ Ciències Socials de 2n d’ESO, amb una carpeta i una pàgina per a cada tema.
 
 1. [L’imperi d’Orient: l’imperi bizantí](tema-1-arriben-canvis/1-imperi-bizanti/)
 2. [L’imperi d’Occident](tema-1-arriben-canvis/2-imperi-occident/)
-   1. Els carolingis: Carlemany
-   2. Els visigots
 3. [Islam: Al-Àndalus i les taifes](tema-1-arriben-canvis/3-islam-al-andalus/)
 
 ### [2. Resar, lluitar i treballar. L’Europa feudal](tema-2-europa-feudal/)
 
 1. [La societat feudal: els estaments](tema-2-europa-feudal/1-societat-feudal/)
-   1. El feu
-   2. Les croades
-   3. L’agricultura de subsistència
 2. [La Baixa Edat Mitjana](tema-2-europa-feudal/2-baixa-edat-mitjana/)
-   1. Les ciutats medievals
-   2. La burgesia i la Pesta Negra
 3. [El romànic i el gòtic](tema-2-europa-feudal/3-romanic-i-gotic/)
 
 ### [3. Comtes, castells i quatre barres. Catalunya medieval](tema-3-catalunya-medieval/)
 
 1. [Els comtats catalans](tema-3-catalunya-medieval/1-comtats-catalans/)
-   1. Feudalització i expansió
 2. [La Corona d’Aragó](tema-3-catalunya-medieval/2-corona-arago/)
 3. [La Catalunya Nova](tema-3-catalunya-medieval/3-catalunya-nova/)
 

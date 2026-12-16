@@ -58,14 +58,13 @@ details[open] summary::after{background:linear-gradient(var(--lletra),var(--llet
 .dins{padding:0 44px 40px clamp(52px,6vw,88px)}
 .dins.obert{padding:14px 0 0}
 .interior h2:not(.ocult){font-size:clamp(34px,4.2vw,54px)}
-.dins>p{max-width:60ch}
-.punts{margin-top:18px;font-size:24px;line-height:1.55;font-weight:700}
-.treball{margin-top:26px;padding:22px 26px 24px;max-width:760px;background:#fff;border:3px solid var(--tinta);border-radius:6px}
+.treball{padding:22px 26px 24px;max-width:760px;background:#fff;border:3px solid var(--tinta);border-radius:6px}
 main>.treball{margin-top:40px}
 .tipus{font-weight:700}
 .treball strong{display:block;font-size:34px;margin:2px 0 8px}
-.dins .buit{margin-top:22px;color:#6a5a4c}
-.materials{display:grid;gap:14px;margin-top:26px;max-width:760px}
+.dins .buit{color:#6a5a4c}
+.materials{display:grid;gap:14px;max-width:760px}
+.treball+.materials,.treball+.buit{margin-top:22px}
 .materials a{display:block;padding:16px 22px;border:3px solid var(--tinta);border-radius:6px;font-weight:700;font-size:22px;line-height:1.25;background:#bcd4e6}
 .materials .activitat{background:#f6cf74}
 .materials small{display:block;margin-top:3px;font-weight:400;font-size:18px}
