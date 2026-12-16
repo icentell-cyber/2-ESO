@@ -1,4 +1,4 @@
-# Tema 2. Menjar, resar i treballar. L’Europa feudal
+# Tema 2. Resar, lluitar i treballar. L’Europa feudal
 
 Reis, senyors, monjos i pagesos: com es vivia i qui manava a l’Europa medieval.
 

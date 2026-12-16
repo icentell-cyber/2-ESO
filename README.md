@@ -14,7 +14,7 @@ Ciències Socials de 2n d’ESO, amb una carpeta i una pàgina per a cada tema.
    2. Els visigots
 3. [Islam: Al-Àndalus i les taifes](tema-1-arriben-canvis/3-islam-al-andalus/)
 
-### [2. Menjar, resar i treballar. L’Europa feudal](tema-2-europa-feudal/)
+### [2. Resar, lluitar i treballar. L’Europa feudal](tema-2-europa-feudal/)
 
 1. [La societat feudal: els estaments](tema-2-europa-feudal/1-societat-feudal/)
    1. El feu
