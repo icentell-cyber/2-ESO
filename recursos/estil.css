@@ -64,20 +64,23 @@ details[open] summary::after{background:linear-gradient(var(--lletra),var(--llet
 .dins{padding:2px 0 20px 46px}
 .dins.obert{padding:8px 0 0}
 .interior h2:not(.ocult){font-size:28px;margin-top:14px}
-.treball{padding:11px 16px 13px;background:#fff;border:2px solid var(--tinta);border-radius:6px}
+.treball{padding:11px 16px 13px;background:#fff;border-radius:14px}
 main>.treball{margin-top:20px}
 .tipus{font-weight:700;font-size:16px}
 .treball strong{display:block;font-size:23px;margin:0 0 3px}
 .treball p{line-height:1.35}
 .dins .buit{color:#6a5a4c}
-.materials{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,clamp(185px,14vw,270px)),1fr));gap:12px}
-.treball+.materials,.treball+.buit{margin-top:10px}
-.materials a{display:flex;flex-direction:column;height:100%;overflow:hidden;border:2px solid var(--tinta);border-radius:6px;font-weight:700;line-height:1.2;background:#bcd4e6}
-.materials img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-bottom:2px solid var(--tinta)}
-.materials span{padding:9px 13px 10px}
-.materials .activitat{background:#f6cf74}
+/* com a 3r: presentació, blau amb el monjo; activitat, groc amb la ploma */
+.materials{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:20px 18px;padding-top:12px}
+.materials a{position:relative;display:flex;align-items:center;height:100%;min-height:76px;padding:10px 18px 10px 104px;border-radius:14px;background:#b5d0e6;font-weight:700;font-size:19px;line-height:1.2;transition:background .15s}
+.materials .activitat{background:#f7c94f}
+.materials img{position:absolute;left:54px;top:50%;height:94px;width:auto;transform:translate(-50%,-54%) rotate(-4deg);transition:transform .2s}
+.materials li:nth-child(even) img{transform:translate(-50%,-54%) rotate(4deg)}
+.materials a:hover{background:#d2e4f2}.materials .activitat:hover{background:#ffdf85}
+.materials a:hover img{transform:translate(-50%,-58%) rotate(0) scale(1.08)}
 .materials small{display:block;margin-top:2px;font-weight:400;font-size:16px}
-.materials a:hover{background:#fff}
+.treball+.materials{margin-top:12px}.treball+.buit{margin-top:10px}
+@media(prefers-reduced-motion:reduce){.materials a,.materials img{transition:none}}
 .veins{margin-top:auto;display:flex;justify-content:space-between;gap:32px;padding:26px 0 20px;font:600 22px/1.1 Grenze,serif}
 .veins .num{font:700 16px/1.5 Alegreya,sans-serif}
 .seg{text-align:right}
@@ -98,9 +101,6 @@ main>.treball{margin-top:20px}
  .temes .text{padding-bottom:10px}
  summary{grid-template-columns:38px minmax(0,1fr) 32px}
  .dins{padding:2px 0 18px}
- .materials{grid-template-columns:1fr}
- .materials a{flex-direction:row;align-items:center}
- .materials img{width:124px;flex:none;align-self:stretch;border:0;border-right:2px solid var(--tinta)}
 }
 @media(max-width:760px){
  .interior{display:block}
