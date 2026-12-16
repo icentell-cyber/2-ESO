@@ -13,3 +13,7 @@ Cadascú neix dins d’un grup, i aquest grup decideix quins drets i quines obli
 ## Activitat: Un còdex il·lustrat
 
 Fes un còdex com els dels monestirs medievals, amb text i il·lustracions, sobre les croades.
+
+## Materials
+
+- [Introducció al feudalisme](presentacio-introduccio-feudalisme.pdf): Presentació, 24 diapositives
