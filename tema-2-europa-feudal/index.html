@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resar, lluitar i treballar. L’Europa feudal, 2n d’ESO</title>
 <meta name="description" content="Reis, senyors, monjos i pagesos: com es vivia i qui manava a l’Europa medieval.">
-<link rel="stylesheet" href="../recursos/estil.css?v=9">
+<link rel="stylesheet" href="../recursos/estil.css?v=10">
 </head>
 <body class="interior vermell">
 <header>
@@ -22,32 +22,27 @@
          <li><a class="activitat" href="CARPETA-DE-L-APARTAT/nom-del-fitxer.pdf"><img src="../recursos/imatges/ploma.svg" alt=""><span>Títol<small>Activitat, 2 pàgines</small></span></a></li>
        </ul> -->
   <h2 class="ocult">Apartats</h2>
-  <details id="1-societat-feudal" name="apartats" open>
-    <summary><span class="n">2.1</span><h3>La societat feudal: els estaments</h3></summary>
+  <section class="apartat" id="1-societat-feudal">
+    <div class="cap-apartat"><span class="n">2.1</span><h3>La societat feudal: els estaments</h3></div>
     <div class="dins">
       <div class="treball"><span class="tipus">Activitat</span><strong>Un còdex il·lustrat</strong><p>Fes un còdex com els dels monestirs medievals, amb text i il·lustracions, sobre les croades.</p></div>
       <ul class="materials"><li><a class="presentacio" href="1-societat-feudal/presentacio-introduccio-feudalisme.pdf"><img src="../recursos/imatges/cavaller.svg" alt=""><span>Introducció al feudalisme<small>Presentació, 24 diapositives</small></span></a></li></ul>
     </div>
-  </details>
-  <details id="2-baixa-edat-mitjana" name="apartats">
-    <summary><span class="n">2.2</span><h3>La Baixa Edat Mitjana</h3></summary>
+  </section>
+  <section class="apartat" id="2-baixa-edat-mitjana">
+    <div class="cap-apartat"><span class="n">2.2</span><h3>La Baixa Edat Mitjana</h3></div>
     <div class="dins">
       <p class="buit"><img src="../recursos/imatges/cavaller.svg" alt="">Encara no hi ha materials.</p>
     </div>
-  </details>
-  <details id="3-romanic-i-gotic" name="apartats">
-    <summary><span class="n">2.3</span><h3>El romànic i el gòtic</h3></summary>
+  </section>
+  <section class="apartat" id="3-romanic-i-gotic">
+    <div class="cap-apartat"><span class="n">2.3</span><h3>El romànic i el gòtic</h3></div>
     <div class="dins">
       <div class="treball"><span class="tipus">Activitat manual</span><strong>Construïm esglésies</strong><p>Fes la maqueta d’una església romànica o gòtica.</p></div>
       <p class="buit"><img src="../recursos/imatges/mestra.svg" alt="">Encara no hi ha materials.</p>
     </div>
-  </details>
+  </section>
   <nav class="veins" aria-label="Altres temes"><a href="../tema-1-arriben-canvis/"><span class="num">Tema 1</span>Arriben canvis</a><a class="seg" href="../tema-3-catalunya-medieval/"><span class="num">Tema 3</span>Comtes, castells i quatre barres</a></nav>
 </main>
-<script>
-// si l'enllaç porta a un apartat (…/#2-imperi-occident), l'obre
-const obre=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
-addEventListener('hashchange',obre);obre();
-</script>
 </body>
 </html>

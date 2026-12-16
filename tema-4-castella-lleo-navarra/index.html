@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veïns amb corona. Els regnes de Castella i Lleó, i Navarra, 2n d’ESO</title>
 <meta name="description" content="Qui governava a la resta de regnes cristians de la península.">
-<link rel="stylesheet" href="../recursos/estil.css?v=9">
+<link rel="stylesheet" href="../recursos/estil.css?v=10">
 </head>
 <body class="interior morat">
 <header>
@@ -22,25 +22,20 @@
          <li><a class="activitat" href="CARPETA-DE-L-APARTAT/nom-del-fitxer.pdf"><img src="../recursos/imatges/ploma.svg" alt=""><span>Títol<small>Activitat, 2 pàgines</small></span></a></li>
        </ul> -->
   <h2 class="ocult">Apartats</h2>
-  <details id="1-castella-i-lleo" name="apartats" open>
-    <summary><span class="n">4.1</span><h3>Castella i Lleó</h3></summary>
+  <section class="apartat" id="1-castella-i-lleo">
+    <div class="cap-apartat"><span class="n">4.1</span><h3>Castella i Lleó</h3></div>
     <div class="dins">
       <p class="buit"><img src="../recursos/imatges/reina.svg" alt="">Encara no hi ha materials.</p>
     </div>
-  </details>
-  <details id="2-navarra" name="apartats">
-    <summary><span class="n">4.2</span><h3>Navarra</h3></summary>
+  </section>
+  <section class="apartat" id="2-navarra">
+    <div class="cap-apartat"><span class="n">4.2</span><h3>Navarra</h3></div>
     <div class="dins">
       <p class="buit"><img src="../recursos/imatges/reina.svg" alt="">Encara no hi ha materials.</p>
     </div>
-  </details>
+  </section>
   <div class="treball"><span class="tipus">Treball</span><strong>Els regnes en 3D</strong><p>Fes mapes en tres dimensions dels diferents regnes.</p></div>
   <nav class="veins" aria-label="Altres temes"><a href="../tema-3-catalunya-medieval/"><span class="num">Tema 3</span>Comtes, castells i quatre barres</a><a class="seg" href="../tema-5-geografia-politica/"><span class="num">Tema 5</span>Qui és qui al mapa</a></nav>
 </main>
-<script>
-// si l'enllaç porta a un apartat (…/#2-imperi-occident), l'obre
-const obre=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
-addEventListener('hashchange',obre);obre();
-</script>
 </body>
 </html>

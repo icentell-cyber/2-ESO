@@ -51,16 +51,10 @@ h1,h2,h3,strong{font-family:Grenze,serif;font-weight:600;line-height:1;text-wrap
 .cap img{width:calc(100% - 24px);height:auto;min-height:0;margin:0 12px;object-fit:contain;object-position:50% 100%}
 .interior h1{font-size:clamp(32px,3vw,50px);margin:4px 0 8px}
 .interior main{display:flex;flex-direction:column;min-height:100vh;min-height:100svh;padding:14px clamp(18px,2.6vw,48px) 0}
-details{border-bottom:2px solid var(--tinta);scroll-margin-top:12px}
-summary{display:grid;grid-template-columns:46px minmax(0,1fr) 32px;align-items:center;padding:13px 0;cursor:pointer;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary .n{font-weight:700}
+.apartat{border-bottom:2px solid var(--tinta);scroll-margin-top:8px}
+.cap-apartat{display:grid;grid-template-columns:46px minmax(0,1fr);align-items:center;padding:15px 0 10px}
+.n{font-weight:700}
 h3{font-size:clamp(23px,2.1vw,29px)}
-summary:hover h3{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
-/* el senyal de més, que passa a ser un menys quan s'obre */
-summary::after{content:"";width:32px;height:32px;border-radius:50%;
- background:linear-gradient(var(--lletra),var(--lletra)) center/14px 3px no-repeat,linear-gradient(var(--lletra),var(--lletra)) center/3px 14px no-repeat,var(--fons)}
-details[open] summary::after{background:linear-gradient(var(--lletra),var(--lletra)) center/14px 3px no-repeat,var(--fons)}
 .dins{padding:2px 0 20px 46px}
 .dins.obert{padding:8px 0 0}
 .interior h2:not(.ocult){font-size:28px;margin-top:14px}
@@ -100,7 +94,7 @@ main>.treball{margin-top:20px}
  .temes li:nth-child(n)::before{width:auto;height:12px;background:var(--sanefa) 0 50%/36px 12px}
  .temes a{grid-template-columns:minmax(0,1fr) 128px;padding:10px var(--marge) 0}
  .temes .text{padding-bottom:10px}
- summary{grid-template-columns:38px minmax(0,1fr) 32px}
+ .cap-apartat{grid-template-columns:38px minmax(0,1fr)}
  .dins{padding:2px 0 18px}
 }
 @media(max-width:760px){
