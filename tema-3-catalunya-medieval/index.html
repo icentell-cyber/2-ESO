@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalunya medieval, 2n d’ESO</title>
+<meta name="description" content="Dels comtats a la Corona d’Aragó, i els regnes veïns de la península.">
+<link rel="stylesheet" href="../recursos/estil.css?v=1">
+</head>
+<body class="interior ocre">
+<header>
+  <nav aria-label="Navegació"><a href="../">Mil anys</a></nav>
+  <div class="cap"><div class="text"><p class="num">Tema 3</p><h1>Catalunya medieval</h1><p class="intro">Dels comtats a la Corona d’Aragó, i els regnes veïns de la península.</p></div>
+  <img src="../recursos/imatges/tema-3.svg" alt="Una església romànica amb campanar, muntanyes nevades i un escut amb quatre barres" width="480" height="418"></div>
+</header>
+<main>
+  <!-- PER PENJAR UN MATERIAL: puja el fitxer a la carpeta de l'apartat i, a sota de tot
+       del <div class="dins"> que toqui, posa-hi aquest bloc (i esborra "Encara no hi ha materials"):
+
+       <ul class="materials">
+         <li><a class="presentacio" href="CARPETA-DE-L-APARTAT/nom-del-fitxer.pdf">Títol<small>Presentació, 12 diapositives</small></a></li>
+         <li><a class="activitat" href="CARPETA-DE-L-APARTAT/nom-del-fitxer.pdf">Títol<small>Activitat, 2 pàgines</small></a></li>
+       </ul> -->
+  <h2 class="ocult">Apartats</h2>
+  <details id="1-comtats-catalans">
+    <summary><span class="n">3.1</span><h3>Els comtats catalans</h3></summary>
+    <div class="dins">
+      <p>Neixen com a frontera de l’imperi carolingi i, a poc a poc, els comtes governen pel seu compte.</p>
+      <ul class="punts"><li>Feudalització i expansió</li><li>La Corona d’Aragó</li><li>La Catalunya Nova</li></ul>
+      <p class="buit">Encara no hi ha materials.</p>
+    </div>
+  </details>
+  <details id="2-castella-lleo-navarra">
+    <summary><span class="n">3.2</span><h3>Els regnes de Castella i Lleó, i Navarra</h3></summary>
+    <div class="dins">
+      <p>Els altres regnes cristians de la península.</p>
+      <p class="buit">Encara no hi ha materials.</p>
+    </div>
+  </details>
+  <div class="treball"><span class="tipus">Treball</span><strong>Els regnes en 3D</strong><p>Fes mapes en tres dimensions dels diferents regnes.</p></div>
+</main>
+<nav class="veins" aria-label="Altres temes"><a href="../tema-2-europa-feudal/"><span class="num">Tema 2</span>Europa feudal</a><a class="seg" href="../tema-4-geografia-politica/"><span class="num">Tema 4</span>Geografia política</a></nav>
+<script>
+// si l'enllaç porta a un apartat (…/#2-imperi-occident), l'obre
+const obre=()=>{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+addEventListener('hashchange',obre);obre();
+</script>
+</body>
+</html>
