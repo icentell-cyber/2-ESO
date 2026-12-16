@@ -1,6 +1,6 @@
 # 2.2. La Baixa Edat Mitjana
 
-[← Tema 2. Europa feudal: l’Edat Mitjana](../)
+[← Tema 2. Menjar, resar i treballar. L’Europa feudal](../)
 
 Les ciutats creixen i apareix un grup social nou. El 1348 la pesta ja s’estén per bona part d’Europa.
 

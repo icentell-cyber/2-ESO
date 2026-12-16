@@ -6,7 +6,7 @@ Ciències Socials de 2n d’ESO, amb una carpeta i una pàgina per a cada tema.
 
 ## Temes
 
-### [1. Arriben canvis: la caiguda de l’Imperi](tema-1-arriben-canvis/)
+### [1. Arriben canvis. La caiguda de l’Imperi](tema-1-arriben-canvis/)
 
 1. [L’imperi d’Orient: l’imperi bizantí](tema-1-arriben-canvis/1-imperi-bizanti/)
 2. [L’imperi d’Occident](tema-1-arriben-canvis/2-imperi-occident/)
@@ -14,7 +14,7 @@ Ciències Socials de 2n d’ESO, amb una carpeta i una pàgina per a cada tema.
    2. Els visigots
 3. [Islam: Al-Àndalus i les taifes](tema-1-arriben-canvis/3-islam-al-andalus/)
 
-### [2. Europa feudal: l’Edat Mitjana](tema-2-europa-feudal/)
+### [2. Menjar, resar i treballar. L’Europa feudal](tema-2-europa-feudal/)
 
 1. [La societat feudal: els estaments](tema-2-europa-feudal/1-societat-feudal/)
    1. El feu
@@ -25,19 +25,23 @@ Ciències Socials de 2n d’ESO, amb una carpeta i una pàgina per a cada tema.
    2. La burgesia i la Pesta Negra
 3. [El romànic i el gòtic](tema-2-europa-feudal/3-romanic-i-gotic/)
 
-### [3. Catalunya medieval](tema-3-catalunya-medieval/)
+### [3. Comtes, castells i quatre barres. Catalunya medieval](tema-3-catalunya-medieval/)
 
 1. [Els comtats catalans](tema-3-catalunya-medieval/1-comtats-catalans/)
    1. Feudalització i expansió
-   2. La Corona d’Aragó
-   3. La Catalunya Nova
-2. [Els regnes de Castella i Lleó, i Navarra](tema-3-catalunya-medieval/2-castella-lleo-navarra/)
+2. [La Corona d’Aragó](tema-3-catalunya-medieval/2-corona-arago/)
+3. [La Catalunya Nova](tema-3-catalunya-medieval/3-catalunya-nova/)
 
-### [4. Geografia política: països i capitals](tema-4-geografia-politica/)
+### [4. Veïns amb corona. Els regnes de Castella i Lleó, i Navarra](tema-4-castella-lleo-navarra/)
+
+1. [Castella i Lleó](tema-4-castella-lleo-navarra/1-castella-i-lleo/)
+2. [Navarra](tema-4-castella-lleo-navarra/2-navarra/)
+
+### [5. Qui és qui al mapa. Geografia política: països i capitals](tema-5-geografia-politica/)
 
 Quins països hi ha al món, on són i quina capital tenen.
 
-### [5. Demografia: geografia de la població](tema-5-demografia/)
+### [6. Quants som? Geografia: demografia](tema-6-demografia/)
 
 Quants som, on vivim i per què creix o disminueix la població.
 
@@ -51,4 +55,4 @@ El repositori és públic: no hi pengis exàmens ni documents amb noms d’alumn
 
 ## Crèdits
 
-Lletres Grenze i Alegreya Sans (llicència OFL). Mapa del tema 4 fet amb dades de Natural Earth.
+Lletres Grenze i Alegreya Sans (llicència OFL). Mapa del tema 5 fet amb dades de Natural Earth.

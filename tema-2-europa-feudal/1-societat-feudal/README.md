@@ -1,6 +1,6 @@
 # 2.1. La societat feudal: els estaments
 
-[← Tema 2. Europa feudal: l’Edat Mitjana](../)
+[← Tema 2. Menjar, resar i treballar. L’Europa feudal](../)
 
 Cadascú neix dins d’un grup, i aquest grup decideix quins drets i quines obligacions té.
 

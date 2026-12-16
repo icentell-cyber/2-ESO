@@ -1,6 +1,6 @@
 # 1.3. Islam: Al-Àndalus i les taifes
 
-[← Tema 1. Arriben canvis: la caiguda de l’Imperi](../)
+[← Tema 1. Arriben canvis. La caiguda de l’Imperi](../)
 
 L’islam neix a Aràbia al segle VII. L’any 711 els musulmans arriben a la península Ibèrica.
 

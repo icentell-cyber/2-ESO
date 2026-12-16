@@ -1,6 +1,6 @@
 # 2.3. El romànic i el gòtic
 
-[← Tema 2. Europa feudal: l’Edat Mitjana](../)
+[← Tema 2. Menjar, resar i treballar. L’Europa feudal](../)
 
 Dues maneres de construir: murs gruixuts i poca llum, o parets altes plenes de vitralls.
 

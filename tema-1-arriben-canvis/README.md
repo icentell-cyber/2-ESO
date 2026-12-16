@@ -1,4 +1,4 @@
-# Tema 1. Arriben canvis: la caiguda de l’Imperi
+# Tema 1. Arriben canvis. La caiguda de l’Imperi
 
 L’any 476 cau l’últim emperador romà d’Occident. A Orient, l’Imperi encara durarà gairebé mil anys més.
 

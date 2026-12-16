@@ -6,7 +6,7 @@
  --sanefa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='24'%3E%3Cpath fill='%23231a16' d='M0 0h72v24H0z'/%3E%3Cpath fill='%23f4e6c8' d='M18 4l12 8-12 8-12-8z'/%3E%3Cpath fill='%23b3361f' d='M18 8l6 4-6 4-6-4z'/%3E%3Cpath fill='%23e8ab35' d='M54 4l12 8-12 8-12-8z'/%3E%3Cpath fill='%2324507f' d='M54 8l6 4-6 4-6-4z'/%3E%3C/svg%3E")}
 /* un color per tema: --fons i la lletra que s'hi llegeix */
 .blau{--fons:#24507f;--lletra:#fff}.vermell{--fons:#a5301b;--lletra:#fff}.ocre{--fons:#e8ab35;--lletra:var(--tinta)}
-.verd{--fons:#2f6b52;--lletra:#fff}.guix{--fons:#f0c9a0;--lletra:var(--tinta)}
+.morat{--fons:#5d2f55;--lletra:#fff}.verd{--fons:#2f6b52;--lletra:#fff}.guix{--fons:#f0c9a0;--lletra:var(--tinta)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--guix);color:var(--tinta);font:400 20px/1.5 Alegreya,sans-serif}
 h1,h2,h3,p,ul,ol{margin:0;padding:0}
