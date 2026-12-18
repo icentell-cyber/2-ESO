@@ -7,7 +7,7 @@
  --sanefa-v:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='72'%3E%3Cpath fill='%23231a16' d='M0 0h24v72H0z'/%3E%3Cpath fill='%23f4e6c8' d='M4 18l8-12 8 12-8 12z'/%3E%3Cpath fill='%23b3361f' d='M8 18l4-6 4 6-4 6z'/%3E%3Cpath fill='%23e8ab35' d='M4 54l8-12 8 12-8 12z'/%3E%3Cpath fill='%2324507f' d='M8 54l4-6 4 6-4 6z'/%3E%3C/svg%3E")}
 /* un color per tema: --fons i la lletra que s'hi llegeix */
 .blau{--fons:#24507f;--lletra:#fff}.vermell{--fons:#a5301b;--lletra:#fff}.ocre{--fons:#e8ab35;--lletra:var(--tinta)}
-.morat{--fons:#5d2f55;--lletra:#fff}.verd{--fons:#2f6b52;--lletra:#fff}.guix{--fons:#f0c9a0;--lletra:var(--tinta)}
+.turquesa{--fons:#1c6670;--lletra:#fff}.morat{--fons:#5d2f55;--lletra:#fff}.verd{--fons:#2f6b52;--lletra:#fff}.guix{--fons:#f0c9a0;--lletra:var(--tinta)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--guix);color:var(--tinta);font:400 18px/1.45 Alegreya,sans-serif}
 h1,h2,h3,p,ul,ol{margin:0;padding:0}
@@ -24,7 +24,7 @@ h1,h2,h3,strong{font-family:Grenze,serif;font-weight:600;line-height:1;text-wrap
 .portada header{padding:12px var(--marge) 14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 18px}
 .portada h1{font-size:clamp(36px,3.6vw,54px)}
 .portada header p{font-size:18px}
-.portada main{flex:1;display:flex}
+.portada main{flex:1;display:flex;flex-direction:column}
 .temes{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr}
 .temes li{display:flex;flex-direction:column;min-height:230px}
 .temes li::before{content:"";height:18px;position:relative;z-index:1}
@@ -33,12 +33,22 @@ h1,h2,h3,strong{font-family:Grenze,serif;font-weight:600;line-height:1;text-wrap
 .temes a{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,53%);gap:8px;padding:12px 14px 0 clamp(16px,1.7vw,30px);background:var(--fons);color:var(--lletra);overflow:hidden}
 .temes li:nth-child(3n+1) a{padding-left:var(--marge)}
 .temes .text{align-self:center;padding-bottom:18px}
-.temes img{width:100%;height:auto;max-height:calc(50vh - 66px);object-fit:contain;object-position:50% 100%;align-self:end;transform-origin:50% 100%;transition:transform .25s}
+.temes img{width:100%;height:auto;max-height:calc(50vh - 112px);object-fit:contain;object-position:50% 100%;align-self:end;transform-origin:50% 100%;transition:transform .25s}
 .temes strong{display:block;font-size:clamp(24px,2.05vw,38px);line-height:1;margin:5px 0 8px}
 .sub{display:block;font-size:clamp(16px,1.15vw,20px);line-height:1.25}
 .temes a:hover img{transform:scale(1.04)}
 .temes a:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
 .temes a:focus-visible{outline-color:var(--lletra);outline-offset:-8px}
+
+/* «Al teu ritme»: materials adaptats, en turquesa i amb la brúixola */
+.ritme{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;padding:26px var(--marge) 8px;background:var(--sanefa) 0 0/54px 18px repeat-x,#1c6670;color:#fff}
+.ritme img{height:66px;width:auto;transition:transform .2s}
+.ritme strong{font-size:clamp(24px,2.05vw,34px)}
+.ritme:hover strong{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.12em}
+.ritme:hover img{transform:rotate(-12deg)}
+.ritme:focus-visible{outline-color:#fff;outline-offset:-8px}
+.materials .adaptat{background:#9fd6d3}.materials .adaptat:hover{background:#bfe6e3}
+.adaptat b{display:table;margin-bottom:4px;padding:1px 9px 2px;border-radius:6px;background:#1c6670;color:#fff;font-size:15px}
 
 /* pàgina de tema: lateral amb el títol i el dibuix, i el contingut al costat */
 .interior{display:grid;grid-template-columns:clamp(250px,25vw,400px) minmax(0,1fr)}
@@ -58,6 +68,7 @@ h3{font-size:clamp(23px,2.1vw,29px)}
 .dins{padding:2px 0 20px 46px}
 .dins.obert{padding:8px 0 0}
 .interior h2:not(.ocult){font-size:28px;margin-top:14px}
+.cap-apartat h2:not(.ocult){font-size:clamp(23px,2.1vw,29px);margin:0}
 .treball{padding:11px 16px 13px;background:#fff;border-radius:14px}
 main>.treball{margin-top:20px}
 .tipus{font-weight:700;font-size:16px}
@@ -90,6 +101,7 @@ main>.treball{margin-top:20px}
  .temes img{max-height:none}
 }
 @media(max-width:600px){
+ .ritme{display:grid;grid-template-columns:60px 1fr;padding-top:20px;background-size:36px 12px}.ritme img{grid-row:span 2}.ritme strong{align-self:end}.ritme .sub{align-self:start}
  .temes{grid-template-columns:1fr}
  .temes li:nth-child(n)::before{width:auto;height:12px;background:var(--sanefa) 0 50%/36px 12px}
  .temes a{grid-template-columns:minmax(0,1fr) 128px;padding:10px var(--marge) 0}

@@ -37,6 +37,10 @@ Quins països hi ha al món, on són i quina capital tenen.
 
 Quants som, on vivim i per què creix o disminueix la població.
 
+### [Al teu ritme](al-teu-ritme/)
+
+Materials adaptats, per temes.
+
 ## Com penjar un material
 
 1. Entra a la carpeta de l’apartat (per exemple `tema-1-arriben-canvis/1-imperi-bizanti/`) i prem **Add file → Upload files**. Millor sense espais ni accents al nom del fitxer.
