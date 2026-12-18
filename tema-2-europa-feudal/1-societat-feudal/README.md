@@ -9,3 +9,4 @@ Fes un còdex com els dels monestirs medievals, amb text i il·lustracions, sobr
 ## Materials
 
 - [Introducció al feudalisme](presentacio-introduccio-feudalisme.pdf): Presentació, 24 diapositives
+- [El feudalisme](activitat-feudalisme.pdf): Activitat per a la llibreta, 7 preguntes
